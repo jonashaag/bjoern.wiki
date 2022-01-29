@@ -40,4 +40,14 @@ Your Contribution Here
    Fork me and send a pull request
 
 
+C compiler
+~~~~~~~~~~
+
+Arch Linux
+   ``pacman -S gcc``
+Ubuntu
+   Ubuntu should come with gcc preinstalled.
+Fedora, CentOS
+   ``dnf install gcc``
+
 .. _homebrew: http://mxcl.github.com/homebrew/
