@@ -10,7 +10,9 @@ def hello_world():
 if __name__ == "__main__":
     import bjoern
 
-    bjoern.run(app, "127.0.0.1", 8000)```
+    bjoern.run(app, "127.0.0.1", 8000)
+```
+
 Advanced usage
 # Bind to TCP host/port pair:
 `bjoern.run(wsgi_application, host, port)`
@@ -29,15 +31,18 @@ Advanced usage
 Alternatively, the mainloop can be run separately:
 
 ```bjoern.listen(wsgi_application, host, port)
-bjoern.run()```
+bjoern.run()
+```
 
 # With metrics. See instrumentation.md for details.
 ```bjoern.listen(wsgi_application, host, port)
-bjoern.run(statsd=...)```
+bjoern.run(statsd=...)
+```
 You can also simply pass a Python socket(-like) object. Note that you are responsible for initializing and cleaning up the socket in that case.
 
 ```bjoern.server_run(socket_object, wsgi_application)
-bjoern.server_run(filedescriptor_as_integer, wsgi_application)```
+bjoern.server_run(filedescriptor_as_integer, wsgi_application)
+```
 
 # This needs manual compilation with `WANT_STATSD=yes`
 `bjoern.server_run(socket_object, wsgi_application, enable_statsd=True)`
