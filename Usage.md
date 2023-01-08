@@ -27,6 +27,7 @@ Advanced usage
 `bjoern.run(wsgi_application, 'unix:@socket_name')`
 
 # Enable statsd metrics. See instrumentation.md for details.
+
 ```bjoern.run(wsgi_application, host, port, statsd=...)
 ```
 
